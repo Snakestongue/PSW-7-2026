@@ -10,12 +10,28 @@ public class group3 {
     boolean hasPiece = true;
     boolean emergency = false;
     public void checkEmergency() {
+        if(emergency == false){
+        System.out.println ("Emergency please fix the code");
+        }else if(emergency == true){
+        System.out.println ("No Emergencys detected");
+        }
 
-    }
+        }
     public void checkBattery() {
-
+       if(battery < 20){
+        System.out.println ("Extremely low battery lasts 1 hour");
+       } else if(battery < 50){
+        System.out.println ("Low battery lasts 3 hours");
+        } else if(battery > 50){
+        System.out.println ("Battery high will last the rest of the day");
+        }
     }
-    public void checkPiece() {
 
+    public void checkPiece() {
+        if(hasPiece == true){
+        System.out.println ("Robot in game piece");
+         } else if(hasPiece == false){
+            System.out.println ("Game piece undected please register game piece");
+        }
     }
 }
