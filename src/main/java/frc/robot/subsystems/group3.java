@@ -10,12 +10,22 @@ public class group3 {
     boolean hasPiece = true;
     boolean emergency = false;
     public void checkEmergency() {
+if (emergency == true) {
+System.out.println("Stop");
+}else{
+    System.out.println ("continue")
 
+} 
     }
     public void checkBattery() {
-
-    }
+if (checkBattery<20)
+System.out.println ("Low power mode");
+else if (checkBattery < 50){
+System.out.println("nothing");
+}else if (checkBattery > 50){
+System.out.println("nothing");
+}
     public void checkPiece() {
-
+if m
     }
 }
