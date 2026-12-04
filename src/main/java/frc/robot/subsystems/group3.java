@@ -9,10 +9,25 @@ public class group3 {
     int battery = 30;
     boolean hasPiece = true;
     boolean emergency = false;
-    public void checkEmergency() {
+    public void checkEmergency() { 
+        if (emergency==true){
+        System.out.println ("Emergency dectected");
+        }
+        else if (emergency==false){
+        System.out.println ("Emergency not detected");
+        }
 
     }
     public void checkBattery() {
+        if (battery<20){
+            System.out.println ("Battery has sufficient charge");
+        }
+        else if (battery<50){
+        System.out.println ("Battery has medium charge.");
+        }
+        else if (battery>50){
+        System.out.println ("battery has insuffient charge");
+        }
 
     }
     public void checkPiece() {
